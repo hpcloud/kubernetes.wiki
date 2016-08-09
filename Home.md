@@ -7,7 +7,7 @@ Community involvement including SIGs, Slack, and community meeting information a
 Current components/efforts/teams and their gh teams and leads:
 * UI: @kubernetes/dashboard-maintainers, @bryk
 * Kubectl: @kubernetes/kubectl, @bgrant0607, labels: component/kubectl, team/ux
-* Docs: @kubernetes/docs, @johndmulhausen, labels: kind/documentation, team/ux
+* Docs: @kubernetes/docs, @jaredbhatti, labels: kind/documentation, team/ux
 * Chinese docs: @kubernetes/chinese-docs-maintainers, @hurf
 * Examples: @kubernetes/examples, @jeffmendoza, labels: kind/example, team/ux
 * Admission controllers: @erictune, @derekwaynecarr, @davidopp, labels: team/control-plane
