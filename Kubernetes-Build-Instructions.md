@@ -7,7 +7,7 @@ e.g. ```git tag hpe-release-1.3.8 v1.3.8-hpe.8```
 * Run ```make clean```
 * Build Kubernetes packages: ```make quick-release```
 * Verify build version is as expected ``` ./kubernetes/_output/dockerized/bin/linux/amd64/kubelet --version```
-* Test kubernetes with new binaries if required 
+* Test kubernetes with new binaries if required.  See [Update Kubernetes](https://github.com/hpcloud/kubernetes/wiki/Test-Kubernetes-binary-update-scripts)
 * Clone https://github.com/hpcloud/kubernetes-distro-packages and checkout ```build-hcp``` branch
 * Copy ```kubernetes.tar.gz``` from ```kubernetes/_output/release-tars/kubernetes.tar.gz``` into ``kubernetes-distro-packages`` directory
 * Clean build output folder from kubernetes-distro-packages ``` rm -rf kubernetes/builds/*```
